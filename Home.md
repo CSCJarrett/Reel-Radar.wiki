@@ -2,6 +2,7 @@ Welcome to the Reel-Radar wiki!
 
 ## Table of Contents
 
+# Overview
 **Project Name**: Reel Radar
 
 **Purpose**: Reel Radar's purpose is to create an app that gives users movie and TV show recommendations with the click of a button. 
