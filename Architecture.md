@@ -9,7 +9,7 @@ This document details information about Reel Radar's frontend and backend archit
 * Flutterflow
 * Figma
 
-##Components
+## Components
 Pages: Flutterflow allows creation of pages for different screens in the app.
 
 Widgets: Flutterflow includes different drag and drop widgets used to build the UI and interactions in the different pages.
@@ -26,4 +26,9 @@ Figma UI Design: The UI for the app is initially created in Figma which allows e
 * Recommendations saved in the backlog and user ratings are saved in the user's account in Firebase
 
 
-#Backend Architecture
+# Backend Architecture
+The main platform used for backend services is Firebase which is comprised of several different components.
+* Firebase Authentication: Verifies user identity using email and password
+* Firestore Database: NoSQL database that stores user information such as their profile picture, saved recommendations, and ratings.
+* Firebase Analytics: Records information about user signups and logins as well as custom events such as movie recommendations generated.
+
