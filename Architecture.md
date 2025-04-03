@@ -1,9 +1,9 @@
-#Purpose:
+# Purpose:
 This document details information about Reel Radar's frontend and backend architecture.
 
-#Architecture Diagram
+# Architecture Diagram
 
-#Frontend Architecture
+# Frontend Architecture
 
 ## Tools
 * Flutterflow
