@@ -28,7 +28,7 @@ Figma UI Design: The UI for the app is initially created in Figma which allows e
 
 # Backend Architecture
 The main platform used for backend services is Firebase which is comprised of several different components.
-* Firebase Authentication: Verifies user identity using email and password
+* Firebase Authentication: Verifies user identity using email and password.
 * Firestore Database: NoSQL database that stores user information such as their profile picture, saved recommendations, and ratings.
 * Firebase Analytics: Records information about user signups and logins as well as custom events such as movie recommendations generated.
 
