@@ -1,7 +1,9 @@
 # Purpose:
-This document details information about Reel Radar's frontend and backend architecture.
+This document details information about Reel Radar's frontend and backend architecture. It focuses on the app's structure, components, and tools used to provide a simple and easy-to-use app and how they interact with each other.
 
 # Architecture Diagram
+The following diagram illustrates the architecture of Reel Radar and the interaction between components.
+![Reel Radar Architecture](https://github.com/user-attachments/assets/e2bc5bb7-90bc-4752-99cd-eb1ce9510429)
 
 # Frontend Architecture
 
@@ -15,6 +17,8 @@ Pages: Flutterflow allows creation of pages for different screens in the app.
 Widgets: Flutterflow includes different drag and drop widgets used to build the UI and interactions in the different pages.
 * Textfields: Allow users to input information into the app
 * Buttons: Allow users to press a button which triggers events in the app
+* Listviews: Displays a scrollable list of items
+
 
 Figma UI Design: The UI for the app is initially created in Figma which allows easy creation of UI. The UI elements and designs can then be imported into Flutterflow for easy implementation in the app.
 
