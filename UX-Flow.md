@@ -28,4 +28,7 @@ Outline of the app's layout.
 
 ## Story Board:
 ![Screenshot 2025-04-20 230225](https://github.com/user-attachments/assets/1f11be3a-5314-4884-a1d1-acb2fcc84b66)
+![Screenshot 2025-04-20 230322](https://github.com/user-attachments/assets/438ced71-9827-4737-b028-706f8805c902)
+![image](https://github.com/user-attachments/assets/a84bc3dc-7e4d-4734-b5e4-1fabddfb8b01)
+
 
