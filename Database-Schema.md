@@ -1,8 +1,8 @@
 # Database Schema
-## Purpose:
+## Purpose
 This page details the backend structure used in Reel Radar such as the documents and collections used.
 
-## Database Diagram:
+## Database Diagram
 Visual representation of the collections and documents used in Reel Radar.
 ![Reel Radar Database Diagram](https://github.com/user-attachments/assets/4bc0838b-1863-4417-a710-42fbc45d60b4)
 
