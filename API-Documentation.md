@@ -3,7 +3,7 @@ This page contains information about the APIs used by Reel Radar for generating 
 
 # API Endpoints
 
-### 1. gemini Api
+### 1. Gemini Api
 
 **Purpose:**
 
