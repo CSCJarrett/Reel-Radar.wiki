@@ -28,17 +28,17 @@ The database security rules are set by Firebase and Flutterflow.
 
 **Purpose:** This section covers the how we collect our metrics using backend services.
 
-Metric #1 - Net Promoter Score - Create an in-app survey and use Google Analytics to collect responses in custom events.
+Metric #1 - **Net Promoter Score** - Create an in-app survey and use Google Analytics to collect responses in custom events.
 
-Metric #2 - Login Rate - Use Google Analytics to track user logins.
+Metric #2 - **Login Rate** - Use Google Analytics to track user logins.
 
-Metric #3 - Registration Rate - Use Google Analytics to track the number of new accounts created.
+Metric #3 - **Registration Rate** - Use Google Analytics to track the number of new accounts created.
 
-Metric #4 - Daily Active Users - Use Firebase to measure DAU.
+Metric #4 - **Daily Active Users** - Use Firebase to measure DAU.
 
-Metric #5 - Click Through Rate - Use Google Analytics custom events to track the number of times the generation button is clicked.
+Metric #5 - **Click Through Rate** - Use Google Analytics custom events to track the number of times the generation button is clicked.
 
-Metric #6 - Number of Saved Movies - Use a custom event to track the average number of movies saved by users using Google Analytics.
+Metric #6 - **Number of Saved Movies** - Use a custom event to track the average number of movies saved by users using Google Analytics.
 
 # Remote Configuration
 
