@@ -5,9 +5,9 @@ Welcome to the Reel-Radar wiki!
 [Architecture](https://github.com/CSCJarrett/Reel-Radar/wiki/Architecture)<br>
 [UX Flow](https://github.com/CSCJarrett/Reel-Radar/wiki/UX-Flow)<br>
 [Database Schema](https://github.com/CSCJarrett/Reel-Radar/wiki/Database-Schema)<br>
-[Metrics](https://github.com/CSCJarrett/Reel-Radar/wiki/Metrics)
-[API Documentation](https://github.com/CSCJarrett/Reel-Radar/wiki/API-Documentation)
-[Backend Services](https://github.com/CSCJarrett/Reel-Radar/wiki/Backend-Services)
+[Metrics](https://github.com/CSCJarrett/Reel-Radar/wiki/Metrics)<br>
+[API Documentation](https://github.com/CSCJarrett/Reel-Radar/wiki/API-Documentation)<br>
+[Backend Services](https://github.com/CSCJarrett/Reel-Radar/wiki/Backend-Services)<br>
 
 # Overview
 **Project Name**: Reel Radar
