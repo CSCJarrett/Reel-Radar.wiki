@@ -57,6 +57,8 @@ Measures user ability to complete certain in-app tasks.
 ### Key Metrics
 
 * Click Through Rate(CTR)
+* Items Saved to Backlog
 
 ### Metric Collection
 * **Click Through Rate(CTR):** Use a custom event to track the number of times the movie generation button is clicked, indicating completion of the golden path.
+* **Items Saved to Backlog:** Tracks the number of times the saved to backlog button is pressed on a generated recommendation.
